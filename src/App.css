@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+}
+
+/* Navbar */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: white;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar h2 {
+  color: black;
+  margin: 0;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #0071e3;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* Hero Section */
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.profile-image {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #0071e3;
+  display: block;
+  margin: 0 auto 25px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.hero h3 {
+  color: #0071e3;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* Cards */
+
+.card {
+  background: white;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  color: black;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Skills */
+
+.skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.skill-badge {
+  background: #0071e3;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+/* Projects */
+
+.project-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.project-card h3 {
+  color: black;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  line-height: 1.5;
+}
+
+/* Certificates */
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+/* Contact */
+
+#contact p {
+  margin-bottom: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .nav-links a {
+    margin: 0 10px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .profile-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .card {
+    margin: 20px;
+    padding: 20px;
+  }
+}
